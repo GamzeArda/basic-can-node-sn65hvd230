@@ -1,0 +1,12 @@
+# KiCad backup files
+*.bak
+*.kicad_prl
+*-backups/
+
+# Temporary files
+*.tmp
+*.lck
+
+# OS files
+.DS_Store
+Thumbs.db
